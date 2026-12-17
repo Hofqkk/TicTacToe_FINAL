@@ -1,0 +1,41 @@
+body {
+    width: 90%;
+    max-width: 360px;
+    margin: 8vh auto;
+    text-align: center;
+    font: 20px Arial, sans-serif;
+    background: white;
+    color: black;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+button {
+    background: white;
+    color: black;
+    border: 2px solid black;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#board button {
+    aspect-ratio: 1;
+    padding: 0;
+    font-size: 60px;
+}
+
+#restart, .win {
+    background: black;
+    color: white;
+}
+
+#restart {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    font-size: 18px;
+}
